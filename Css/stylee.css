@@ -163,7 +163,7 @@ width:115px ;
 }
 
 .first-prop h4{
-    font-size: 14px;
+    font-size: 15px;
 }
 
 
@@ -190,7 +190,7 @@ color: gray;
 
 
  .third-prop .img-prop{
-   width: 90%;
+   width: 100%;
    height: 90px; 
    background-image:linear-gradient(#7c3aed73),url(../pic/new-york.jpeg);
    background-repeat: no-repeat;
@@ -213,7 +213,7 @@ color: gray;
 }
 
 .third-prop .img-prop-2{
-   width: 90%;
+   width: 100%;
    height: 90px; 
    background-image:linear-gradient(#7c3aed73),url(../pic/los-angeles.jpeg);
    background-repeat: no-repeat;
@@ -238,7 +238,7 @@ color: gray;
 
 
 .third-prop .img-prop-3{
-   width: 90%;
+   width: 100%;
    height: 90px; 
    background-image:linear-gradient(#7c3aed73),url(../pic/miami.jpeg);
    background-repeat: no-repeat;
